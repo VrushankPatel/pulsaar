@@ -3,9 +3,9 @@ entries:
   pulsaar:
   - apiVersion: v2
     appVersion: v0.1.0
-    created: "2026-12-23T05:02:50.93253623Z"
+    created: "2026-12-30T05:18:04.956242276Z"
     description: A Helm chart for Pulsaar webhook deployment
-    digest: e9e0a24eb563b379c3592d9f836ce9e47221fd1f65f06194ea3a92101bcd1a0c
+    digest: 053c3c5420c7e6282b64e3fe7597a7963e642bc0b76d1e565410ede8d76921c0
     home: https://github.com/VrushankPatel/pulsaar
     keywords:
     - kubernetes
@@ -22,4 +22,4 @@ entries:
     urls:
     - https://VrushankPatel.github.io/pulsaar/pulsaar-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-23T05:02:50.930944539Z"
+generated: "2026-12-30T05:18:04.955718715Z"
